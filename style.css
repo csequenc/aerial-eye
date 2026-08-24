@@ -1,0 +1,407 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f8fafc,
+            #eef2ff
+        );
+
+    color: #172033;
+
+    min-height: 100vh;
+}
+
+
+/* ================= HEADER ================= */
+
+header {
+    height: 70px;
+
+    background: #0f172a;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 7%;
+}
+
+
+.brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 21px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+
+.brand-icon {
+    font-size: 27px;
+}
+
+
+.prototype {
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+    color: #cbd5e1;
+
+    background: #1e293b;
+
+    padding: 8px 13px;
+
+    border-radius: 20px;
+}
+
+
+/* ================= MAIN ================= */
+
+main {
+    width: min(1000px, 92%);
+
+    margin: auto;
+
+    padding: 45px 0;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+
+.road-symbol {
+    font-size: 45px;
+
+    margin-bottom: 10px;
+}
+
+
+.hero h1 {
+    font-size: 40px;
+
+    margin-bottom: 12px;
+}
+
+
+.hero p {
+    color: #64748b;
+
+    font-size: 16px;
+}
+
+
+/* ================= DETECTOR ================= */
+
+.detector {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 15px 40px
+        rgba(15, 23, 42, 0.08);
+
+    text-align: center;
+}
+
+
+/* ================= IMAGE ================= */
+
+.upload-box {
+    width: 100%;
+
+    height: 400px;
+
+    border: 2px dashed #cbd5e1;
+
+    border-radius: 18px;
+
+    background: #f8fafc;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    overflow: hidden;
+
+    margin-bottom: 22px;
+}
+
+
+.upload-box img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+.placeholder {
+    color: #94a3b8;
+}
+
+
+.camera-icon {
+    font-size: 55px;
+
+    margin-bottom: 12px;
+}
+
+
+.placeholder h2 {
+    color: #475569;
+
+    font-size: 20px;
+
+    margin-bottom: 7px;
+}
+
+
+.placeholder p {
+    font-size: 13px;
+}
+
+
+/* ================= BUTTON ================= */
+
+input[type="file"] {
+    display: none;
+}
+
+
+.upload-button {
+    display: inline-block;
+
+    background: #2563eb;
+
+    color: white;
+
+    padding: 14px 25px;
+
+    border-radius: 11px;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.upload-button:hover {
+    background: #1d4ed8;
+
+    transform: translateY(-1px);
+}
+
+
+/* ================= MODEL STATUS ================= */
+
+.model-status {
+    margin-top: 20px;
+
+    font-size: 14px;
+
+    color: #64748b;
+
+    font-weight: 600;
+}
+
+
+.model-ready {
+    color: #16a34a;
+}
+
+
+.model-error {
+    color: #dc2626;
+}
+
+
+/* ================= RESULT ================= */
+
+.result {
+    margin-top: 25px;
+
+    padding: 25px;
+
+    border-radius: 16px;
+
+    background: #f8fafc;
+}
+
+
+.hidden {
+    display: none;
+}
+
+
+.result-icon {
+    font-size: 48px;
+
+    margin-bottom: 7px;
+}
+
+
+.result h2 {
+    font-size: 28px;
+
+    margin-bottom: 8px;
+}
+
+
+.result p {
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+
+/* ================= INFO ================= */
+
+.info {
+    margin-top: 25px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 10px 30px
+        rgba(15, 23, 42, 0.05);
+}
+
+
+.info > h2 {
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+
+.steps {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+.step {
+    text-align: center;
+
+    padding: 15px;
+}
+
+
+.step span {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 42px;
+
+    height: 42px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    background: #dbeafe;
+
+    color: #2563eb;
+
+    font-weight: 800;
+}
+
+
+.step h3 {
+    margin: 12px 0 8px;
+}
+
+
+.step p {
+    color: #64748b;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    text-align: center;
+
+    color: #94a3b8;
+
+    font-size: 12px;
+
+    padding: 20px;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 0 20px;
+    }
+
+    .prototype {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .upload-box {
+        height: 280px;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aerial Eye | Road Classification</title>
+
+    <!-- TensorFlow.js (pin to compatible UMD build) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.7.4/dist/tf.min.js"></script>
+
+    <!-- Teachable Machine (pin to browser UMD build) -->
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        <span class="brand-icon">◈</span>
+        <span>AERIAL EYE</span>
+    </div>
+
+    <span class="prototype">AI ROAD ANALYSIS • PROTOTYPE</span>
+</header>
+
+
+<main>
+
+    <section class="hero">
+
+        <div class="road-symbol">🛣️</div>
+
+        <h1>Road Condition Classification</h1>
+
+        <p>
+            Upload a road image and let Aerial Eye
+            classify its condition.
+        </p>
+
+    </section>
+
+
+    <section class="detector">
+
+        <div class="upload-box" id="preview">
+
+            <div class="placeholder">
+
+                <div class="camera-icon">📷</div>
+
+                <h2>Upload a Road Image</h2>
+
+                <p>
+                    JPG, JPEG or PNG
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <label
+            for="imageInput"
+            class="upload-button">
+
+            📁 Choose Image
+
+        </label>
+
+        <input
+            type="file"
+            id="imageInput"
+            accept="image/png, image/jpeg, image/jpg"
+        >
+
+
+        <div
+            id="modelStatus"
+            class="model-status">
+
+            Loading Aerial Eye AI model...
+
+        </div>
+
+
+        <div
+            id="result"
+            class="result hidden">
+
+            <div id="resultIcon"
+                 class="result-icon">
+            </div>
+
+            <h2 id="resultText">
+            </h2>
+
+            <p id="predictedClass">
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <section class="info">
+
+        <h2>How It Works</h2>
+
+        <div class="steps">
+
+            <div class="step">
+
+                <span>01</span>
+
+                <h3>Upload</h3>
+
+                <p>
+                    Upload an image captured
+                    from a road environment.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <span>02</span>
+
+                <h3>Classify</h3>
+
+                <p>
+                    Aerial Eye analyzes the
+                    image using the trained
+                    AI model.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <span>03</span>
+
+                <h3>Result</h3>
+
+                <p>
+                    The system identifies
+                    whether the road contains
+                    a pothole.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+    Aerial Eye • AI-powered road condition classification
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
