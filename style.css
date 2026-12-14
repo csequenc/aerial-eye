@@ -405,3 +405,7 @@ footer {
     }
 
 }
+
+.upload-button { border: 0; }
+.upload-button:disabled { opacity: 0.55; cursor: wait; }
+.upload-button:focus-visible { outline: 3px solid #f59e0b; outline-offset: 4px; }

@@ -26,7 +26,6 @@
     <span class="prototype">AI ROAD ANALYSIS • PROTOTYPE</span>
 </header>
 
-
 <main>
 
     <section class="hero">
@@ -41,7 +40,6 @@
         </p>
 
     </section>
-
 
     <section class="detector">
 
@@ -61,14 +59,9 @@
 
         </div>
 
-
-        <label
-            for="imageInput"
-            class="upload-button">
-
-            📁 Choose Image
-
-        </label>
+        <button type="button" class="upload-button" id="choose" disabled>
+            Choose image
+        </button>
 
         <input
             type="file"
@@ -76,18 +69,16 @@
             accept="image/png, image/jpeg, image/jpg"
         >
 
-
         <div
-            id="modelStatus"
+            id="modelStatus" role="status"
             class="model-status">
 
             Loading Aerial Eye AI model...
 
         </div>
 
-
         <div
-            id="result"
+            id="result" aria-live="polite"
             class="result hidden">
 
             <div id="resultIcon"
@@ -103,7 +94,6 @@
         </div>
 
     </section>
-
 
     <section class="info">
 
@@ -124,7 +114,6 @@
 
             </div>
 
-
             <div class="step">
 
                 <span>02</span>
@@ -139,7 +128,6 @@
 
             </div>
 
-
             <div class="step">
 
                 <span>03</span>
@@ -147,9 +135,7 @@
                 <h3>Result</h3>
 
                 <p>
-                    The system identifies
-                    whether the road contains
-                    a pothole.
+                    Review the predicted label and model score. This prototype cannot establish road safety.
                 </p>
 
             </div>
@@ -160,11 +146,9 @@
 
 </main>
 
-
 <footer>
     Aerial Eye • AI-powered road condition classification
 </footer>
-
 
 <script src="script.js"></script>
 
